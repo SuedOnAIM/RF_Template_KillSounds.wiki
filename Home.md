@@ -9,5 +9,5 @@ Youtube video tutorial for setting up the modding tools.
 
 
 ***
-# Setting Up the template
+# Setting Up the Template
 
