@@ -20,5 +20,6 @@ Youtube video tutorial for setting up the modding tools.
 ![p7](https://user-images.githubusercontent.com/8041921/170127315-1d909640-d757-4209-9000-dcce44bc3001.png)
 
 ***
-[![youtubethumbnail](http://img.youtube.com/vi/1Ixl-Jp2z-M/0.jpg)](http://www.youtube.com/watch?v=1Ixl-Jp2z-M "How to Make Music Mods for Ravenfield")
 basically the same procedure as making a music mod from my template
+
+[![youtubethumbnail](http://img.youtube.com/vi/1Ixl-Jp2z-M/0.jpg)](http://www.youtube.com/watch?v=1Ixl-Jp2z-M "How to Make Music Mods for Ravenfield")
